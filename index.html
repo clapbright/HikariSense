@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clap Bright - Lampu Pintar Kendali Tepukan & Smartphone | SMK Industri Kreatif</title>
+  <meta name="description" content="Clap Bright adalah lampu pintar dengan kendali tepukan tangan dan smartphone berbasis Wemos D1 Mini. Proyek siswa Kelas XII SIJA SMK Industri Kreatif." />
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#beranda">
+      <div class="brand-logo">
+        <i class="bi bi-lightbulb-fill"></i>
+      </div>
+      <span class="brand-name">Clap<strong>Bright</strong></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#latar-belakang">Latar Belakang</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tujuan">Tujuan & Manfaat</a></li>
+        <li class="nav-item"><a class="nav-link" href="#komponen">Komponen</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cara-kerja">Cara Kerja</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skema">Skema Wiring</a></li>
+        <li class="nav-item"><a class="nav-link" href="#demo">Demo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#ebook">Book</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tim">Tim</a></li>
+        <li class="nav-item"><a class="nav-link btn-cta" href="#kontak">Konsultasi Gratis</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO / BERANDA
+============================================================ -->
+<section id="beranda" class="hero-section">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="hero-badge">
+          <i class="bi bi-award-fill me-2"></i> Proyek Siswa SMK Industri Kreatif
+        </div>
+        <h1 class="hero-title">
+          Clap Bright<br/>
+          <span class="text-primary">Lampu Pintar Kendali Tepukan & Smartphone</span>
+        </h1>
+        <p class="hero-desc">
+          Lampu pintar dengan kendali tepukan tangan dan smartphone berbasis Wemos D1 Mini. Proyek inovatif dari siswa Kelas XII Sistem Informasi Jaringan dan Aplikasi.
+        </p>
+        <div class="school-info mb-4">
+          <div class="school-badge">
+            <i class="bi bi-building"></i>
+            <div>
+              <strong>SMK Industri Kreatif - Kota Bekasi</strong>
+              <p class="mb-0">Kelas XII SIJA | Tahun Ajaran 2025/2026</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box">
+            <h3>2 Metode</h3>
+            <p>Kendali Lampu</p>
+          </div>
+          <div class="stat-box">
+            <h3>8 Komponen</h3>
+            <p>Elektronik</p>
+          </div>
+        </div>
+        <div class="d-flex gap-3 flex-wrap mt-4">
+          <a href="#latar-belakang" class="btn btn-primary btn-lg">
+            <i class="bi bi-rocket-takeoff me-2"></i> Lihat Detail Proyek
+          </a>
+          <a href="#demo" class="btn btn-outline-primary btn-lg">
+            <i class="bi bi-play-circle me-2"></i> Tonton Demo
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="hero-image">
+          <!-- GANTI dengan foto produk asli -->
+          <img src="https://i.pinimg.com/736x/db/ca/60/dbca60fa4f23fbbe7420e8668b8883b3.jpg" alt="Clap Bright System" class="img-fluid rounded-3 shadow" />
+          <div class="hero-float-card card-1">
+            <i class="bi bi-hand-thumbs-up"></i>
+            <span>Kendali Tepukan</span>
+          </div>
+          <div class="hero-float-card card-2">
+            <i class="bi bi-phone"></i>
+            <span>Kendali Smartphone</span>
+          </div>
+          <div class="hero-float-card card-3">
+            <i class="bi bi-wifi"></i>
+            <span>WiFi Web Server</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     LATAR BELAKANG
+============================================================ -->
+<section id="latar-belakang" class="section-latar-belakang py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Pendahuluan</span>
+      <h2 class="section-title">Latar Belakang Proyek</h2>
+      <p class="section-desc"><strong>Clap Bright diciptakan dan apa masalah yang ingin diselesaikan? </strong></p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-10 mx-auto" data-aos="fade-up">
+        <div class="card shadow-sm">
+          <div class="card-body p-4 p-lg-5">
+            <h4 class="mb-4"><i class="bi bi-file-text text-primary me-2"></i>Latar Belakang</h4>
+            
+            <p>Lampu merupakan perangkat listrik yang sangat penting dalam kehidupan sehari-hari. Namun, pada umumnya lampu masih dikendalikan menggunakan saklar manual yang mengharuskan pengguna untuk mendekat dan menyentuh saklar tersebut. Cara ini terkadang kurang praktis, terutama saat kondisi gelap, tangan sedang penuh, atau bagi pengguna dengan keterbatasan gerak.</p>
+            
+            <p>Seiring dengan perkembangan teknologi, sistem otomatisasi dan kendali jarak dekat dapat diterapkan untuk meningkatkan kenyamanan dan efisiensi. Salah satu penerapan teknologi tersebut adalah pengendalian lampu menggunakan suara tepukan tangan dan perangkat smartphone.</p>
+            
+            <p>Berdasarkan hal tersebut, dibuatlah proyek <strong>Clap Bright</strong>, yaitu sistem lampu pintar yang memiliki dua metode pengendalian, yaitu:</p>
+            
+            <div class="row g-3 my-4">
+              <div class="col-md-6">
+                <div class="metode-box">
+                  <div class="metode-number">1</div>
+                  <h5><i class="bi bi-hand-index-thumb text-primary me-2"></i>Tepukan Tangan</h5>
+                  <p>Menggunakan tepukan tangan sebagai kontrol manual tanpa sentuhan</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="metode-box">
+                  <div class="metode-number">2</div>
+                  <h5><i class="bi bi-phone text-success me-2"></i>Smartphone</h5>
+                  <p>Menggunakan smartphone melalui web server yang disediakan oleh Wemos D1 Mini</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="alert alert-info">
+              <i class="bi bi-lightbulb-fill me-2"></i>
+              <strong>Catatan Penting:</strong> Proyek ini dirancang tidak hanya sebagai tugas sekolah, tetapi sebagai solusi nyata yang dapat diterapkan dalam kehidupan sehari-hari dan dapat dikembangkan lebih lanjut.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TUJUAN & MANFAAT
+============================================================ -->
+<section id="tujuan" class="section-tujuan py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Tujuan & Manfaat</span>
+      <h2 class="section-title">Tujuan dan Manfaat Proyek</h2>
+      <p class="section-desc"><strong> apa yang ingin dicapai dan manfaat yang dihasilkan dari proyek ini?</strong></p>
+    </div>
+
+    <div class="row g-4 mb-5">
+      <!-- Tujuan -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body p-4">
+            <h4 class="mb-4"><i class="bi bi-bullseye text-primary me-2"></i>Tujuan Proyek</h4>
+            <ul class="custom-list">
+              <li>
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Membuat lampu pintar dengan dua metode pengendalian</span>
+              </li>
+              <li>
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Menerapkan fungsi Wemos D1 Mini sebagai pengendali dan pemancar WiFi</span>
+              </li>
+              <li>
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Meningkatkan kenyamanan pengguna dalam mengontrol lampu</span>
+              </li>
+              <li>
+                <i class="bi bi-check-circle-fill text-primary"></i>
+                <span>Membuktikan penerapan teknologi otomasi sederhana yang berguna</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manfaat -->
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="card h-100 shadow-sm">
+          <div class="card-body p-4">
+            <h4 class="mb-4"><i class="bi bi-star-fill text-warning me-2"></i>Manfaat Proyek</h4>
+            <ul class="custom-list">
+              <li>
+                <i class="bi bi-arrow-right-circle-fill text-success"></i>
+                <span>Memberikan alternatif pengendalian lampu yang lebih praktis</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill text-success"></i>
+                <span>Mengurangi ketergantungan pada saklar manual</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill text-success"></i>
+                <span>Membantu pengguna dalam kondisi tertentu (gelap, jarak jauh)</span>
+              </li>
+              <li>
+                <i class="bi bi-arrow-right-circle-fill text-success"></i>
+                <span>Menjadi media pembelajaran teknologi yang aplikatif dan realistis</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Gambaran Umum Sistem -->
+    <div class="row">
+      <div class="col-lg-10 mx-auto" data-aos="fade-up">
+        <div class="card border-primary shadow">
+          <div class="card-header bg-primary text-white py-3">
+            <h4 class="mb-0"><i class="bi bi-diagram-3 me-2"></i>Gambaran Umum Sistem</h4>
+          </div>
+          <div class="card-body p-4">
+            <p class="lead mb-4">Sistem Clap Bright dirancang dengan dua jalur kendali yang saling melengkapi:</p>
+            
+            <div class="row g-4">
+              <div class="col-md-6">
+                <div class="sistem-overview-card">
+                  <div class="sistem-icon bg-primary">
+                    <i class="bi bi-hand-index-thumb"></i>
+                  </div>
+                  <h5 class="mt-3">1. Kendali Tepukan Tangan</h5>
+                  <p>Lampu dapat dinyalakan atau dimatikan hanya dengan tepukan tangan yang terdeteksi oleh sensor suara.</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="sistem-overview-card">
+                  <div class="sistem-icon bg-success">
+                    <i class="bi bi-phone"></i>
+                  </div>
+                  <h5 class="mt-3">2. Kendali Web Server</h5>
+                  <p>Wemos D1 Mini diatur sebagai pemancar WiFi dan web server sederhana. Pengguna dapat membuka alamat IP Wemos melalui browser di smartphone untuk mengontrol lampu.</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="alert alert-info mt-4 mb-0">
+              <i class="bi bi-info-circle-fill me-2"></i>
+              <strong>Keunggulan Sistem:</strong> Dengan dua metode ini, sistem tetap dapat digunakan meskipun salah satu metode tidak digunakan.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     KOMPONEN & SPESIFIKASI
+============================================================ -->
+<section id="komponen" class="section-komponen py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Spesifikasi Teknis</span>
+      <h2 class="section-title">Alat dan Bahan</h2>
+      <p class="section-desc">Daftar lengkap komponen elektronik yang digunakan dalam proyek</p>
+    </div>
+
+    <!-- Tabel Komponen -->
+    <div class="row mb-5">
+      <div class="col-12" data-aos="fade-up">
+        <div class="card shadow-sm">
+          <div class="card border-primary shadow">
+          <div class="card-body p-4">
+            <h4 class="mb-4"><i class="bi bi-cpu-fill text-primary me-2"></i>Tabel Alat dan Bahan</h4>
+            <div class="table-responsive">
+              <table class="table table-hover align-middle">
+                <thead class="table-primary">
+                  <tr>
+                    <th width="5%" class="text-center">No</th>
+                    <th width="25%">Nama Alat / Bahan</th>
+                    <th width="10%" class="text-center">Jumlah</th>
+                    <th width="60%">Keterangan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-center">1</td>
+                    <td><strong>Wemos D1 Mini</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Alat utama yang mengatur kerja sistem, menerima perintah, dan menyediakan koneksi WiFi</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">2</td>
+                    <td><strong>Sound Sensor (Merah)</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Alat untuk mendeteksi bunyi tepukan tangan sebagai perintah</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">3</td>
+                    <td><strong>Relay 1 Channel</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Saklar otomatis yang berfungsi menyalakan dan mematikan lampu</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">4</td>
+                    <td><strong>Lampu AC</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Lampu rumah yang dikendalikan oleh sistem</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">5</td>
+                    <td><strong>Breadboard</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Tempat merangkai komponen agar rapi tanpa perlu menyolder</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">6</td>
+                    <td><strong>Kabel Jumper</strong></td>
+                    <td class="text-center">Secukupnya</td>
+                    <td>Kabel kecil untuk menghubungkan antar komponen elektronik</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">7</td>
+                    <td><strong>Kabel listrik & fitting lampu</strong></td>
+                    <td class="text-center">1 set</td>
+                    <td>Penghubung lampu ke sumber listrik rumah</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">8</td>
+                    <td><strong>Smartphone</strong></td>
+                    <td class="text-center">1 unit</td>
+                    <td>Digunakan untuk mengontrol lampu melalui web browser</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CARA KERJA SISTEM
+============================================================ -->
+<section id="cara-kerja" class="section-cara-kerja py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Alur Kerja</span>
+      <h2 class="section-title">Cara Kerja Sistem</h2>
+      <p class="section-desc">Proses step-by-step bagaimana Clap Bright bekerja</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Cara Kerja Tepukan -->
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="card h-100 border-primary shadow-sm">
+          <div class="card-header bg-primary text-white py-3">
+            <h4 class="mb-0"><i class="bi bi-hand-thumbs-up-fill me-2"></i>Cara Kerja: Kendali Tepukan Tangan</h4>
+          </div>
+          <div class="card-body p-4">
+            <div class="timeline-vertical">
+              <div class="timeline-item">
+                <div class="timeline-badge">1</div>
+                <div class="timeline-content">
+                  <h6>Pengguna melakukan tepukan tangan</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge">2</div>
+                <div class="timeline-content">
+                  <h6>Sensor suara mendeteksi bunyi tepukan</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge">3</div>
+                <div class="timeline-content">
+                  <h6>Wemos D1 Mini menerima sinyal dari sensor</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge">4</div>
+                <div class="timeline-content">
+                  <h6>Sistem mengubah kondisi lampu (menyala atau mati)</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge">5</div>
+                <div class="timeline-content">
+                  <h6>Relay bekerja sebagai saklar otomatis</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cara Kerja Smartphone -->
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="card h-100 border-success shadow-sm">
+          <div class="card-header bg-success text-white py-3">
+            <h4 class="mb-0"><i class="bi bi-phone-fill me-2"></i>Cara Kerja: Kendali Web Server</h4>
+          </div>
+          <div class="card-body p-4">
+            <div class="timeline-vertical">
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">1</div>
+                <div class="timeline-content">
+                  <h6>Wemos D1 Mini diatur sebagai pemancar WiFi</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">2</div>
+                <div class="timeline-content">
+                  <h6>Pengguna menghubungkan smartphone ke WiFi Wemos</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">3</div>
+                <div class="timeline-content">
+                  <h6>Pengguna membuka alamat IP Wemos melalui browser</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">4</div>
+                <div class="timeline-content">
+                  <h6>Tampilan halaman web menyediakan tombol ON dan OFF</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">5</div>
+                <div class="timeline-content">
+                  <h6>Perintah dari web diproses oleh Wemos D1 mini</h6>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-badge bg-success">6</div>
+                <div class="timeline-content">
+                  <h6>Relay menyalakan atau mematikan lampu</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SKEMA WIRING
+============================================================ -->
+<section id="skema" class="section-skema py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Diagram Rangkaian</span>
+      <h2 class="section-title">Skema Wiring dan Penyambungan</h2>
+      <p class="section-desc">Panduan lengkap penyambungan komponen elektronik dan listrik AC</p>
+    </div>
+
+    <!-- Tabel Wiring Elektronik -->
+    <div class="row mb-5">
+      <div class="col-12" data-aos="fade-up">
+        <div class="card border-primary shadow-sm">
+          <div class="card-header bg-primary py-3">
+              <h4 class="mb-0"><i class="bi bi-diagram-3-fill me-2"></i>Tabel Wiring (Penyambungan Rangkaian)</h4>
+          </div>
+          <div class="card-body p-4">
+            <div class="table-responsive">
+              <table class="table table-bordered table-hover align-middle">
+                <thead class="table-primary">
+                  <tr>
+                    <th width="5%" class="text-center">No</th>
+                    <th width="20%">Komponen</th>
+                    <th width="20%">Bagian Komponen</th>
+                    <th width="25%">Disambungkan ke</th>
+                    <th width="30%">Penjelasan Nonteknis</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-center">1</td>
+                    <td rowspan="3" class="align-middle"><strong>Sound Sensor</strong></td>
+                    <td>Pin <code>+</code></td>
+                    <td><code>3V3</code> Wemos</td>
+                    <td>Memberi daya agar sensor dapat bekerja</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">2</td>
+                    <td>Pin <code>G</code></td>
+                    <td><code>GND</code> Wemos</td>
+                    <td>Jalur pengaman arus listrik</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">3</td>
+                    <td>Pin <code>DO</code></td>
+                    <td>Pin <code>D2</code> Wemos</td>
+                    <td>Mengirim sinyal saat ada tepukan tangan</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">4</td>
+                    <td rowspan="3" class="align-middle"><strong>Relay</strong></td>
+                    <td>Pin <code>VCC</code></td>
+                    <td><code>5V</code> Wemos</td>
+                    <td>Memberi daya ke relay</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">5</td>
+                    <td>Pin <code>GND</code></td>
+                    <td><code>GND</code> Wemos</td>
+                    <td>Jalur pengaman relay</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">6</td>
+                    <td>Pin <code>IN</code></td>
+                    <td>Pin <code>D5</code> Wemos</td>
+                    <td>Jalur perintah untuk menyalakan atau mematikan lampu</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tabel Wiring Lampu AC -->
+    <div class="row mb-5">
+      <div class="col-12" data-aos="fade-up">
+        <div class="card border-warning shadow-sm">
+          <div class="card-header bg-warning py-3">
+            <h4 class="mb-0 text-dark"><i class="bi bi-lightbulb-fill me-2"></i>Wiring Rangkaian Lampu (Listrik AC)</h4>
+          </div>
+          <div class="card-body p-4">
+            <div class="alert alert-danger mb-4">
+              <i class="bi bi-exclamation-triangle-fill me-2"></i>
+              <strong>PERINGATAN KESELAMATAN:</strong> Penyambungan listrik AC harus dilakukan oleh orang yang berpengalaman. Pastikan listrik dalam kondisi mati saat merangkai.
+            </div>
+            <div class="table-responsive">
+              <table class="table table-bordered table-hover align-middle">
+                <thead class="table-warning">
+                  <tr>
+                    <th width="5%" class="text-center">No</th>
+                    <th width="20%">Komponen</th>
+                    <th width="25%">Jalur Kabel</th>
+                    <th width="25%">Disambungkan ke</th>
+                    <th width="25%">Keterangan</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="text-center">1</td>
+                    <td><strong>Sumber listrik</strong></td>
+                    <td>Kabel fase <code>(L)</code></td>
+                    <td><code>COM</code> Relay</td>
+                    <td>Jalur listrik utama</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">2</td>
+                    <td><strong>Relay</strong></td>
+                    <td><code>NO</code> (Normally Open)</td>
+                    <td>Lampu</td>
+                    <td>Lampu aktif saat relay menyala</td>
+                  </tr>
+                  <tr>
+                    <td class="text-center">3</td>
+                    <td><strong>Lampu</strong></td>
+                    <td>Kabel netral <code>(N)</code></td>
+                    <td>Sumber listrik</td>
+                    <td>Jalur balik listrik</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Diagram Visual (Placeholder) -->
+    <div class="row">
+      <div class="col-lg-10 mx-auto" data-aos="fade-up">
+        <div class="card shadow">
+          <div class="card-body p-4 text-center">
+            <h4 class="mb-4"><i class="bi bi-diagram-2-fill text-primary me-2"></i>Diagram Skema Wiring</h4>
+            <!-- GANTI dengan diagram wiring asli -->
+            <img src="https://i.pinimg.com/1200x/b9/3c/fe/b93cfe8e8ad04259b8cae31c299faba2.jpg" alt="Diagram Wiring Clap Bright" class="img-fluid rounded-3 border" />
+            <p class="text-muted mt-3 mb-0">
+              <i class="bi bi-info-circle-fill me-1"></i>
+              Gambar di atas adalah placeholder. Ganti dengan foto/diagram skema wiring yang sebenarnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     DEMO VIDEO
+============================================================ -->
+<section id="demo" class="section-demo py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Demo Video</span>
+      <h2 class="section-title">Lihat Clap Bright Beraksi</h2>
+      <p class="section-desc">Tonton video demonstrasi cara kerja dan pengujian sistem Clap Bright</p>
+    </div>
+
+    <div class="row justify-content-center" data-aos="zoom-in">
+      <div class="col-lg-10">
+        <div class="video-wrapper shadow-lg">
+          <!-- GANTI dengan video demo asli -->
+          <iframe width="100%" height="500" src="https://www.youtube.com/embed/ZDIj2sp5orM" title="Clap Bright Demo Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <p class="text-center text-muted mt-3">
+          <i class="bi bi-camera-video-fill me-1"></i>
+          Video demonstrasi pengujian sistem Clap Bright dengan kedua metode kendali
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EBOOK SECTION
+============================================================ -->
+<section id="ebook" class="section-ebook py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Panduan Lengkap</span>
+      <h2 class="section-title">E-Book Gratis</h2>
+      <p class="section-desc">Download panduan lengkap instalasi, penggunaan, dan troubleshooting Clap Bright</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Ebook 1 -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="card ebook-card h-100 shadow-sm">
+          <div class="ebook-cover-wrapper">
+            <!-- GANTI SRC dengan gambar cover ebook asli -->
+            <img src="https://i.pinimg.com/736x/86/02/1c/86021c88818b65fa9999a97d5dc040bd.jpg" alt="Ebook Panduan Instalasi" class="ebook-cover-img" />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Panduan Instalasi Clap Bright</h5>
+            <p class="card-text">Langkah demi langkah cara merangkai, memasang, dan mengkonfigurasi sistem Clap Bright dari awal.</p>
+            <div class="ebook-meta">
+              <span><i class="bi bi-file-pdf"></i> PDF</span>
+              <span><i class="bi bi-file-earmark-text"></i> 32 Halaman</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white">
+            <button class="btn btn-outline-primary w-100 mb-2" data-bs-toggle="modal" data-bs-target="#ebookModal1">
+              <i class="bi bi-eye"></i> Preview
+            </button>
+            <a href="#" onclick="return handleDownload('panduan-instalasi-clap-bright.pdf')" class="btn btn-primary w-100">
+              <i class="bi bi-download"></i> Download Gratis
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ebook 2 -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card ebook-card h-100 shadow-sm">
+          <div class="ebook-cover-wrapper">
+            <!-- GANTI SRC dengan gambar cover ebook asli -->
+            <img src="https://i.pinimg.com/736x/28/93/67/2893672bc0826d22b4990652c9f169f2.jpg" alt="Ebook Pemrograman Wemos" class="ebook-cover-img" />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Pemrograman Wemos D1 Mini</h5>
+            <p class="card-text">Source code lengkap dan penjelasan detail pemrograman Wemos D1 Mini untuk sistem Clap Bright.</p>
+            <div class="ebook-meta">
+              <span><i class="bi bi-file-pdf"></i> PDF</span>
+              <span><i class="bi bi-file-earmark-text"></i> 48 Halaman</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white">
+            <button class="btn btn-outline-primary w-100 mb-2" data-bs-toggle="modal" data-bs-target="#ebookModal2">
+              <i class="bi bi-eye"></i> Preview
+            </button>
+            <a href="https://drive.google.com/file/d/1GWoaLVbtSkkvHax1J6cMXOgNxavPyt04/view?usp=drive_link" onclick="previewEbook"
+                class="btn btn-primary w-100">
+              <i class="bi bi-download"></i> Download Gratis
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ebook 3 -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card ebook-card h-100 shadow-sm">
+          <div class="ebook-cover-wrapper">
+            <!-- GANTI SRC dengan gambar cover ebook asli -->
+            <img src="https://i.pinimg.com/736x/c1/0f/4b/c10f4b77648179bd23d06a8e67887b8f.jpg" alt="Ebook Troubleshooting" class="ebook-cover-img" />
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Troubleshooting & FAQ</h5>
+            <p class="card-text">Solusi masalah umum, tips optimasi, dan pertanyaan yang sering ditanyakan seputar Clap Bright.</p>
+            <div class="ebook-meta">
+              <span><i class="bi bi-file-pdf"></i> PDF</span>
+              <span><i class="bi bi-file-earmark-text"></i> 24 Halaman</span>
+            </div>
+          </div>
+          <div class="card-footer bg-white">
+            <button class="btn btn-outline-primary w-100 mb-2" data-bs-toggle="modal" data-bs-target="#ebookModal3">
+              <i class="bi bi-eye"></i> Preview
+            </button>
+            <a href="#" onclick="return handleDownload('troubleshooting-faq-clap-bright.pdf')" class="btn btn-primary w-100">
+              <i class="bi bi-download"></i> Download Gratis
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Ebook Modals -->
+<!-- Modal 1 -->
+<div class="modal fade" id="ebookModal1" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-book me-2 text-primary"></i>Preview: Panduan Instalasi Clap Bright</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="ebook-preview p-3">
+          <h3>BAB 1 - Persiapan Alat dan Bahan</h3>
+          <p>Sebelum memulai instalasi Clap Bright, pastikan Anda telah menyiapkan semua komponen berikut:</p>
+          <ul>
+            <li>Wemos D1 Mini (1 unit)</li>
+            <li>Sound Sensor Merah (1 unit)</li>
+            <li>Relay 1 Channel (1 unit)</li>
+            <li>Breadboard dan kabel jumper</li>
+            <li>Lampu AC dan fitting E27</li>
+          </ul>
+          <h3 class="mt-4">Langkah Instalasi</h3>
+          <p><strong>1. Rangkai Komponen Elektronik</strong> - Susun Wemos D1 Mini, Sound Sensor, dan Relay pada breadboard sesuai diagram wiring.</p>
+          <p><strong>2. Upload Program</strong> - Upload source code ke Wemos D1 Mini menggunakan Arduino IDE.</p>
+          <p><strong>3. Sambungkan ke Listrik AC</strong> - Hubungkan relay dengan lampu AC sesuai skema kelistrikan.</p>
+          <div class="text-center text-muted mt-4 p-3 bg-light rounded">
+            <p><i class="bi bi-lock-fill"></i> Preview terbatas</p>
+            <p class="mb-0">Download PDF lengkap untuk membaca seluruh panduan</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        <a href="#" onclick="return handleDownload('panduan-instalasi-clap-bright.pdf')" class="btn btn-primary">
+          <i class="bi bi-download me-1"></i> Download PDF Lengkap
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="ebookModal2" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-book me-2 text-primary"></i>Preview: Pemrograman Wemos D1 Mini</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="ebook-preview p-3">
+          <h3>Pengenalan Wemos D1 Mini</h3>
+          <p>Wemos D1 Mini adalah board mikrokontroler berbasis ESP8266 yang sangat populer untuk proyek IoT. Board ini memiliki built-in WiFi dan mudah diprogram menggunakan Arduino IDE.</p>
+          <h4 class="mt-4">Fitur Utama:</h4>
+          <ul>
+            <li><strong>WiFi Built-in:</strong> Mendukung protokol 802.11 b/g/n</li>
+            <li><strong>11 Digital I/O Pins:</strong> Semua pin mendukung PWM</li>
+            <li><strong>1 Analog Input:</strong> Resolusi 10-bit</li>
+            <li><strong>Micro USB:</strong> Untuk power dan programming</li>
+          </ul>
+          <h3 class="mt-4">Source Code Preview</h3>
+          <pre class="bg-light p-3 rounded"><code>#include &lt;ESP8266WiFi.h&gt;
+
+const int soundSensor = D2;
+const int relay = D5;
+// ... kode selengkapnya di PDF</code></pre>
+          <div class="text-center text-muted mt-4 p-3 bg-light rounded">
+            <p><i class="bi bi-lock-fill"></i> Preview terbatas</p>
+            <p class="mb-0">Download PDF untuk source code lengkap dan penjelasan detail</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        <a href="#" onclick="return handleDownload('pemrograman-wemos-d1-mini.pdf')" class="btn btn-primary">
+          <i class="bi bi-download me-1"></i> Download PDF Lengkap
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="ebookModal3" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><i class="bi bi-book me-2 text-primary"></i>Preview: Troubleshooting & FAQ</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <div class="ebook-preview p-3">
+          <h3>Masalah Umum dan Solusi</h3>
+          <div class="faq-item-preview mb-3">
+            <h5><i class="bi bi-question-circle text-primary me-2"></i>Lampu tidak merespons tepukan tangan?</h5>
+            <p><strong>Solusi:</strong></p>
+            <ul>
+              <li>Periksa koneksi Sound Sensor ke Wemos D1 Mini</li>
+              <li>Pastikan posisi sensor menghadap ke area tepukan</li>
+              <li>Cek sensitivitas sensor dengan memutar potensio</li>
+            </ul>
+          </div>
+          <div class="faq-item-preview mb-3">
+            <h5><i class="bi bi-question-circle text-primary me-2"></i>Tidak bisa terhubung ke WiFi Wemos?</h5>
+            <p><strong>Solusi:</strong></p>
+            <ul>
+              <li>Periksa nama WiFi (SSID) dan password di source code</li>
+              <li>Restart Wemos D1 Mini dengan menekan tombol reset</li>
+              <li>Pastikan smartphone Anda mendukung WiFi 2.4GHz</li>
+            </ul>
+          </div>
+          <div class="text-center text-muted mt-4 p-3 bg-light rounded">
+            <p><i class="bi bi-lock-fill"></i> Preview terbatas</p>
+            <p class="mb-0">Download PDF untuk 20+ troubleshooting dan FAQ lengkap</p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+        <a href="#" onclick="return handleDownload('troubleshooting-faq-clap-bright.pdf')" class="btn btn-primary">
+          <i class="bi bi-download me-1"></i> Download PDF Lengkap
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     TIM PEMBUAT
+============================================================ -->
+<section id="tim" class="section-tim py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Tim Proyek</span>
+      <h2 class="section-title">Tim Pembuat Clap Bright</h2>
+      <p class="section-desc">Siswa Kelas XII - Sistem Informasi Jaringan dan Aplikasi<br/>SMK Industri Kreatif Kota Bekasi | Tahun Ajaran 2025/2026</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Anggota 1: Andika Putra -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="card team-card h-100 shadow-sm">
+          <div class="team-photo-wrapper">
+            <!-- GANTI SRC dengan foto asli Andika Putra -->
+            <img src="https://i.pinimg.com/736x/86/02/1c/86021c88818b65fa9999a97d5dc040bd.jpg" alt="Andika Putra" class="team-photo" />
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Andika Putra</h5>
+            <p class="team-role">Anggota Tim</p>
+            <p class="card-text">Siswa Kelas XII SIJA - SMK Industri Kreatif</p>
+            <div class="team-social mt-3">
+              <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="#" title="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Anggota 2: Choerul Aqso -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card team-card h-100 shadow-sm">
+          <div class="team-photo-wrapper">
+            <!-- GANTI SRC dengan foto asli Choerul Aqso -->
+            <img src="https://i.pinimg.com/736x/28/93/67/2893672bc0826d22b4990652c9f169f2.jpg" alt="Choerul Aqso" class="team-photo" />
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Choerul Aqso</h5>
+            <p class="team-role">Anggota Tim</p>
+            <p class="card-text">Siswa Kelas XII SIJA - SMK Industri Kreatif</p>
+            <div class="team-social mt-3">
+              <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="#" title="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Anggota 3: Syaifudin Zuhri -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card team-card h-100 shadow-sm">
+          <div class="team-photo-wrapper">
+            <!-- GANTI SRC dengan foto asli Syaifudin Zuhri -->
+            <img src="https://i.pinimg.com/736x/c1/0f/4b/c10f4b77648179bd23d06a8e67887b8f.jpg" alt="Syaifudin Zuhri" class="team-photo" />
+          </div>
+          <div class="card-body text-center">
+            <h5 class="card-title">Syaifudin Zuhri</h5>
+            <p class="team-role">Anggota Tim</p>
+            <p class="card-text">Siswa Kelas XII SIJA - SMK Industri Kreatif</p>
+            <div class="team-social mt-3">
+              <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+              <a href="#" title="TikTok"><i class="bi bi-tiktok"></i></a>
+              <a href="#" title="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     KESIMPULAN
+============================================================ -->
+<section id="kesimpulan" class="section-kesimpulan py-5 bg-light">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 mx-auto" data-aos="fade-up">
+        <div class="card border-0 shadow-lg">
+          <div class="card-body p-5 text-center">
+            <div class="kesimpulan-icon mb-4">
+              <i class="bi bi-check-circle-fill text-success"></i>
+            </div>
+            <p class="mb-4">
+              Proyek <strong>Clap Bright</strong> merupakan sistem lampu pintar dengan dua metode kendali yang saling melengkapi, yaitu kendali suara dan kendali melalui smartphone. Sistem ini dirancang sebagai solusi praktis yang dapat diterapkan di lingkungan rumah serta memiliki potensi pengembangan lebih lanjut.
+            </p>
+            
+            <p class="mb-4">
+              Dengan perancangan yang matang dan manfaat yang jelas, proyek ini diharapkan dapat memberikan kontribusi positif dalam pembelajaran dan penerapan teknologi otomasi sederhana.
+            </p>
+
+            <div class="school-footer mt-5">
+              <div class="school-logo mb-3">
+                <i class="bi bi-building text-primary" style="font-size: 3rem;"></i>
+              </div>
+              <h5 class="text-primary mb-2">SMK Industri Kreatif</h5>
+              <p class="text-muted mb-1">Kelas XII - Sistem Informasi Jaringan dan Aplikasi</p>
+              <p class="text-muted">Tahun Ajaran 2025/2026</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     KONTAK / KONSULTASI GRATIS
+============================================================ -->
+<section id="kontak" class="section-kontak py-5">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <span class="section-tag">Hubungi Kami</span>
+      <h2 class="section-title">Konsultasi Gratis</h2>
+      <p class="section-desc">Ada pertanyaan seputar proyek Clap Bright? Hubungi tim kami</p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div>
+              <h6>Alamat</h6>
+              <p>SMK Industri Kreatif<br/>Kota Bekasi, Jawa Barat</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-envelope-fill"></i>
+            </div>
+            <div>
+              <h6>Email</h6>
+              <p>clapbright26@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-phone-fill"></i>
+            </div>
+            <div>
+              <h6>Telepon / WhatsApp</h6>
+              <p>+62 895-1223-80104</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="bi bi-clock-fill"></i>
+            </div>
+            <div>
+              <h6>Waktu Respon</h6>
+              <p>Senin - Jumat<br/>08.00 - 15.00 WIB</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <form id="contactForm">
+              <div class="alert alert-primary">
+              <i class="bi bi-info-circle-fill me-2"></i>
+              <bold>Demikian</bold> Isi data Anda pada formulir di bawah ini dengan lengkap, mulai dari nama, alamat email aktif, serta pertanyaan atau kebutuhan yang ingin Anda konsultasikan. Tim kami akan meninjau pesan Anda dan segera menghubungi melalui email untuk memberikan solusi terbaik sesuai kebutuhan smart lighting Anda.
+            </div>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label class="form-label">Pesan</label>
+                  <textarea class="form-control" name="message" id="pesan" rows="5" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary btn-lg w-100">
+                    <i class="bi bi-send-fill"></i> Kirim Pesan
+                  </button>
+                </div>
+              </div>
+            </form>
+            <div id="formSuccess" class="alert alert-success mt-3 d-none">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Pesan Anda telah terkirim! Kami akan segera menghubungi Anda.
+            </div>
+            <div id="formError" class="alert alert-danger mt-3 d-none">
+              <i class="bi bi-exclamation-triangle-fill me-2"></i>
+              <strong>Gagal mengirim!</strong> <span id="errorMessage"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="footer py-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="d-flex align-items-center mb-3">
+          <div class="brand-logo me-2">
+            <i class="bi bi-lightbulb-fill"></i>
+          </div>
+          <span class="brand-name"><strong>Clap Bright</strong></span>
+        </div>
+        <p>Solusi lampu pintar berbasis IoT yang hemat energi, mudah digunakan, dan terpercaya untuk rumah modern Indonesia.</p>
+        <div class="social-links">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com/clapbright"><i class="bi bi-github"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <h6>Produk</h6>
+        <ul class="footer-links">
+          <li><a href="#produk">Clap Bright</a></li>
+          <li><a href="#layanan">Fitur</a></li>
+          <li><a href="#cara-kerja">Teknologi</a></li>
+          <li><a href="#ebook">E-Book</a></li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <h6>Perusahaan</h6>
+        <ul class="footer-links">
+          <li><a href="#tim">Tentang Kami</a></li>
+          <li><a href="#tim">Tim</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <h6>Bantuan</h6>
+        <ul class="footer-links">
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Panduan</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Warranty</a></li>
+        </ul>
+      </div>
+      <div class="col-md-6 col-lg-2">
+        <h6>Legal</h6>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="my-4" />
+    <div class="text-center">
+      <p class="mb-0">&copy; 2026 <strong>Clap Bright</strong>. All Rights Reserved. Made with in Indonesia.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<!-- EmailJS SDK -->
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
